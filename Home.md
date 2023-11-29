@@ -24,3 +24,4 @@ Denna wiki kommer att innehålla följande information:
     - Protokoll för introduktion av ny information
     - Instruktion för användning av `git` och relevanta subkommandon
     - Instruktion för användning av Markdown i syftet dokumentation på GitHub
+    - Mall för loggbok
