@@ -19,10 +19,10 @@ Denna wiki kommer att innehålla följande information:
     - Kopplingsscheman
     - Ritningar
 - **Dokumentföringsprotokoll, instruktioner och mallar**
-    - Protokoll för skrivande av loggbok
+    - [Protokoll för skrivande av loggbok](Protokoll;-Skrivande-av-loggbok)
     - Protokoll för differentiering av ansvarig individ i skriven dokumentation
     - Protokoll för introduktion av ny information
     - Instruktion för användning av `git` och relevanta subkommandon
     - Instruktion för användning av Markdown i syftet dokumentation på GitHub
     - Mall för loggbok
-    - Mall för protokoll
+    - [Mall för protokoll](Mall;-Protokoll)

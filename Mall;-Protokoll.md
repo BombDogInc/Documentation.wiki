@@ -1,12 +1,14 @@
-Detta dokument är i syfte att protokollföra processen [process].
-## Regler
-* ### [Regel 1]
-[Regel förklaring]
+Detta dokument är i syfte att protokollföra processen: [PROCESS].
+Syftet med protokollföring av olika processer är att bibehålla ett konsekvent format på skriftligt material producerat av en grupp på mer än en individ.
 
----
-* ### [Regel 2]
-[Regel förklaring]
+## Riktlinjer
+### §1. [RIKTLINJE 1]
+[RIKTLINJE BESKRIVNING]
 
----
+### §2. [RIKTLINJE 2]
+[RIKTLINJE BESKRIVNING]
+
+[...]
+
 ## Noteringar
-[Extra noteringar / "Inga vidare noteringar"]
+[NOTERINGAR/"Inga vidare noteringar."]
