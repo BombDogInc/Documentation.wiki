@@ -13,9 +13,10 @@ Nuvarande förhållning ser bra ut då alla moment som skulle påbörjas vid det
 
 ## Relevanta källor
 // Benyam //  
+- [Fakta om uppbyggnad av sumo robot](https://ironreignrobotics.org/2016-04-12-sumo-tips/)
+- [Youtube video om hur man bygger upp en sumo robot](https://www.youtube.com/watch?v=7n9D0KPkl7A)
 
 # Nästa tillfälle
 Nästa tillfälle ska följande saker göras:
-- [ARBETE 1]
-- [ARBETE 2]
-- ...
+- Forsätta skissa
+- Undersöka om sumo
