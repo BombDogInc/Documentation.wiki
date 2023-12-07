@@ -17,6 +17,7 @@ Nuvarande förhållning ser bra ut då alla moment som skulle påbörjas vid det
 - [Youtube video om hur man bygger upp en sumo robot](https://www.youtube.com/watch?v=7n9D0KPkl7A)
 
 # Nästa tillfälle
+// Benyam //  
 Nästa tillfälle ska följande saker göras:
 - Forsätta skissa
 - Undersöka om sumo
