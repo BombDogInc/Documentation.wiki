@@ -9,10 +9,10 @@ Denna wiki kommer att innehålla följande information:
     - Utförandeplan
     - Arbetsfördelning
     - Material
-- **Loggböcker**
+- [**Loggböcker**](#loggböcker)
     - Utfört arbete
     - Planerat arbete
-    - Förhållningssätt gemtemot projektplan
+    - Förhållning gemtemot projek och tidstplan
 - **Hård och mjukvaruspecifik information**
     - Monteringssätt
     - Pindiagram
@@ -24,5 +24,8 @@ Denna wiki kommer att innehålla följande information:
     - Protokoll för introduktion av ny information
     - Instruktion för användning av `git` och relevanta subkommandon
     - Instruktion för användning av Markdown i syftet dokumentation på GitHub
-    - Mall för loggbok
+    - [Mall för loggbok](Mall;-Loggbok)
     - [Mall för protokoll](Mall;-Protokoll)
+
+# Loggböcker
+- [Torsdag 7e December 2023](X.Log;-2023-12-07)
